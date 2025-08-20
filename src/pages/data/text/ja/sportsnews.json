@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "title": "スポーツニュース - {website.name}",
+    "subtitle": "あらゆるスポーツの有名選手に関する最新ニュースをお届けします。"
+  },
+  "questionTypes": [
+    {
+      "title": "選手の活動",
+      "examples": [
+        "[Athlete Name] は今日何をしていますか？",
+        "[Sport Name] における [Athlete Name] の最新情報は？",
+        "[Team Name] が最近関わった出来事は何ですか？"
+      ],
+      "icon": "newspaper"
+    },
+    {
+      "title": "功績と受賞歴",
+      "examples": [
+        "[Athlete Name] は2025年にどの賞を受賞しましたか？",
+        "[Team Name] の最新の功績は何ですか？",
+        "今年の [Award Name] の受賞者は誰ですか？"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "最近のハイライト",
+      "examples": [
+        "[Athlete Name] の今週のトップモーメントは何ですか？",
+        "[Sport Name] のイベントでの最新ハイライトは？",
+        "2025年8月11日の [Event Name] では何が起きましたか？"
+      ],
+      "icon": "calendar"
+    }
+  ],
+  "placeholder": "選手ニュースについて質問してください（例：「[Athlete Name] は今日何をしていますか？」）",
+  "submitText": "ニュースを取得",
+  "loadingText": "ニュースを取得中...",
+  "errorText": "ニュースの取得中にエラーが発生しました。もう一度お試しください。",
+  "tips": [
+    "特定の選手名やチーム名を使ってニュースを絞り込みましょう。",
+    "日付（例：「今日」や「今週」）を含めると最新情報が得られます。",
+    "イベントや賞に関する質問で詳細な報道が得られます。"
+  ]
+}

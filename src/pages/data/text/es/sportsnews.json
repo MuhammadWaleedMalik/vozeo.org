@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "title": "Noticias Deportivas - {website.name}",
+    "subtitle": "Mantente al día con las últimas noticias sobre atletas famosos de todos los deportes."
+  },
+  "questionTypes": [
+    {
+      "title": "Actividades de los Atletas",
+      "examples": [
+        "¿Qué está haciendo [Athlete Name] hoy?",
+        "¿Cuáles son las últimas noticias sobre [Athlete Name] en [Sport Name]?",
+        "¿En qué eventos recientes ha participado [Team Name]?"
+      ],
+      "icon": "newspaper"
+    },
+    {
+      "title": "Logros y Premios",
+      "examples": [
+        "¿Qué premios ganó [Athlete Name] en 2025?",
+        "¿Cuáles son los últimos logros de [Team Name]?",
+        "¿Quién ganó el [Award Name] este año?"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "Momentos Recientes Destacados",
+      "examples": [
+        "¿Cuáles fueron los mejores momentos de [Athlete Name] esta semana?",
+        "¿Cuáles son los últimos momentos destacados de los eventos de [Sport Name]?",
+        "¿Qué pasó en [Event Name] el 11 de agosto de 2025?"
+      ],
+      "icon": "calendar"
+    }
+  ],
+  "placeholder": "Pregunta sobre noticias de atletas (ej.: '¿Qué está haciendo [Athlete Name] hoy?')",
+  "submitText": "Obtener Noticias",
+  "loadingText": "Cargando noticias...",
+  "errorText": "Ocurrió un error al obtener las noticias. Por favor, inténtalo de nuevo.",
+  "tips": [
+    "Usa nombres específicos de atletas o equipos para noticias más precisas.",
+    "Incluye fechas (ej.: 'hoy' o 'esta semana') para actualizaciones recientes.",
+    "Pregunta sobre eventos o premios para una cobertura más detallada."
+  ]
+}

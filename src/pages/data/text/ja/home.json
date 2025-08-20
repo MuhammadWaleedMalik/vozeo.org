@@ -1,0 +1,98 @@
+{
+  "content_set_1": {
+    "page1": {
+      "title": "BeIN、リーグ1の放送権問題で一部料金を保留",
+      "description": "SportBusinessの情報によると、BeIN Sportsはフランスプロサッカーリーグ（LFP）との試合選択に関する継続的な問題により、最新のリーグ1国内放送権料の75％のみを支払い、470万ユーロ（550万ドル）を保留しています。",
+      "links": [
+        {
+          "text": "始める",
+          "to": "/signup"
+        }
+      ]
+    },
+    "page2": {
+      "cards": [
+        {
+          "title": "メディア",
+          "description": "独占：DAZNが日本でのブンデスリーガ放映権を獲得",
+          "link": "/feature1",
+          "linkText": "もっと読む"
+        },
+        {
+          "title": "スポンサーシップ＆マーケティング",
+          "description": "SLS、シーズン終了までのStakeとの契約を確保",
+          "link": "/feature2",
+          "linkText": "もっと読む"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "メディア",
+        "description": "BBC、Boxxerとの提携でリングに復帰",
+        "link": "/streaming",
+        "linkText": "2025年8月8日"
+      },
+      {
+        "title": "スポーツ分析",
+        "description": "ギネス、ヴィラとの3つの飲料契約を開始",
+        "link": "/analytics",
+        "linkText": "データを探る"
+      },
+      {
+        "title": "ファンエンゲージメントプラットフォーム",
+        "description": "インタラクティブなデジタル体験を通じてファンとつながる",
+        "link": "/fan-engagement",
+        "linkText": "コミュニティに参加"
+      }
+    ]
+  },
+  "content_set_2": {
+    "page1": {
+      "title": "消費者向けブランドがF1チームのスポンサー成長を牽引と予測",
+      "description": "専門家は、F1の中央レベルでスポンサーを行う消費者向けブランドの新たな波が、モータースポーツに参戦するチームに新しい商業的機会を提供すると予測しています。",
+      "links": [
+        {
+          "text": "今すぐ探る",
+          "to": "/quantum"
+        }
+      ]
+    },
+    "page2": {
+      "cards": [
+        {
+          "title": "モータースポーツ",
+          "description": "独占：Revolut、アウディF1との高度な交渉中",
+          "link": "/ml-feature",
+          "linkText": "詳細を知る"
+        },
+        {
+          "title": "スポンサーシップ",
+          "description": "独占：ハミルトン契約がPerplexityの初の取り組みをマーク",
+          "link": "/cloud-feature",
+          "linkText": "詳細を知る"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "量子アルゴリズム",
+        "description": "複雑な計算問題を解決する高度なアルゴリズム",
+        "link": "/quantum-algorithms",
+        "linkText": "さらに発見"
+      },
+      {
+        "title": "AI最適化",
+        "description": "AI駆動の自動化ツールでワークフローを最適化",
+        "link": "/ai-optimization",
+        "linkText": "方法を学ぶ"
+      },
+      {
+        "title": "データセキュリティ",
+        "description": "最先端のAI暗号化でデータを保護",
+        "link": "/data-security",
+        "linkText": "今すぐ保護"
+      }
+    ]
+  }
+}

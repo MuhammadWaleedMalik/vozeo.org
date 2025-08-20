@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "title": "Terms of Service - {website.name}",
+    "subtitle": "The rules and guidelines for using our sports news platform effectively."
+  },
+  "sections": [
+    {
+      "title": "Acceptance of Terms",
+      "description": "By accessing or using {website.name}, you agree to be bound by these Terms of Service. If you do not agree, please refrain from using our platform.",
+      "icon": "file"
+    },
+    {
+      "title": "User Accounts",
+      "description": "You may need to create an account to access certain features. You are responsible for maintaining the confidentiality of your account and password, and for all activities that occur under your account.",
+      "icon": "user"
+    },
+    {
+      "title": "Content Usage",
+      "description": "All content on {website.name}, including news articles, videos, and images, is owned by us or our licensors. You may not reproduce, distribute, or modify this content without prior written consent.",
+      "icon": "file"
+    },
+    {
+      "title": "Service Availability",
+      "description": "{website.name} strives to provide uninterrupted service, but we are not liable for any downtime or interruptions. We may perform maintenance or updates at our discretion.",
+      "icon": "clock"
+    },
+    {
+      "title": "Termination",
+      "description": "We reserve the right to suspend or terminate your access to {website.name} if you violate these terms. Termination may occur without prior notice in cases of severe breaches.",
+      "icon": "x"
+    },
+    {
+      "title": "Governing Law",
+      "description": "These Terms of Service are governed by the laws of [Your Jurisdiction]. Any disputes will be resolved in the courts of [Your Jurisdiction].",
+      "icon": "shield"
+    }
+  ]
+}

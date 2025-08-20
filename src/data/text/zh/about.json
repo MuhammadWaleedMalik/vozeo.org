@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "title": "使用 {website.name} 进行全球体育报道",
+    "subtitle": "为您带来来自世界各地的最新体育新闻、精彩集锦和深度见解。"
+  },
+  "mission": {
+    "title": "我们的使命",
+    "description": "{website.name} 致力于提供全面的体育新闻，通过实时更新、专家分析以及来自 200 多个国家的独家报道，将全球的球迷连接在一起。"
+  },
+  "features": {
+    "title": "让 {website.name} 脱颖而出的特点",
+    "items": [
+      {
+        "id": 1,
+        "title": "全球新闻",
+        "description": "随时掌握来自世界各大体育项目的最新新闻与故事。",
+        "icon": "news"
+      },
+      {
+        "id": 2,
+        "title": "现场直播更新",
+        "description": "观看来自全球顶级联赛和赛事的精彩集锦和赛后分析。",
+        "icon": "video"
+      },
+      {
+        "id": 3,
+        "title": "深度分析",
+        "description": "使用我们的高级体育分析工具深入了解详细统计数据与趋势。",
+        "icon": "stats"
+      },
+      {
+        "id": 4,
+        "title": "球迷社区",
+        "description": "加入全球体育爱好者网络，分享并讨论您的热情。",
+        "icon": "users"
+      },
+      {
+        "id": 5,
+        "title": "全球覆盖",
+        "description": "覆盖 {primaryColor1}200+ 国家{primaryColor1}，将体育世界带到您身边。",
+        "icon": "globe"
+      },
+      {
+        "id": 6,
+        "title": "即时集锦",
+        "description": "通过我们的自动集锦技术捕捉并重温关键时刻。",
+        "icon": "camera"
+      }
+    ]
+  },
+  "stats": {
+    "title": "{website.name} 在全球的影响",
+    "items": [
+      {
+        "value": "200+",
+        "label": "覆盖国家",
+        "percentage": 90
+      },
+      {
+        "value": "500M+",
+        "label": "每月浏览量",
+        "percentage": 85
+      },
+      {
+        "value": "50+",
+        "label": "涉及体育项目",
+        "percentage": 75
+      },
+      {
+        "value": "10K+",
+        "label": "每日文章数",
+        "percentage": 70
+      }
+    ]
+  },
+  "team": {
+    "title": "我们的全球团队",
+    "members": [
+   {
+        "name": "John Smith",
+        "role": "Chief Editor",
+        "image": "https://uploads-sportbusiness.imgix.net/uploads/2024/11/Miyamoto-headshot-landscape.png?auto=compress,format&crop=faces,entropy,edges&fit=crop&w=160&h=150"
+      },
+      {
+        "name": "Emma Johnson",
+        "role": "Sports Analyst",
+        "image": "https://uploads-sportbusiness.imgix.net/uploads/2024/09/RaShauna-headshot-v2.png?auto=compress,format&crop=faces,entropy,edges&fit=crop&w=160&h=150"
+      },
+      {
+        "name": "Alex Brown",
+        "role": "Video Producer",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvimUwV6Klnce5mN0H88MDegesoD30Kfv6Zw&s"
+      }
+       ]
+  }
+}

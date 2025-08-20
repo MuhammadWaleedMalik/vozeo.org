@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "title": "Tecnología Deportiva - {website.name}",
+    "subtitle": "Explora las últimas innovaciones y tecnologías que están moldeando el futuro del deporte."
+  },
+  "questionTypes": [
+    {
+      "title": "Tecnología Wearable",
+      "examples": [
+        "¿Cuáles son los últimos dispositivos portátiles para [Sport Name]?",
+        "¿Cómo mide [Device Name] el rendimiento de los jugadores?",
+        "¿Cuáles son los beneficios de los wearables en el entrenamiento de [Team Name]?"
+      ],
+      "icon": "cpu"
+    },
+    {
+      "title": "Software de Análisis",
+      "examples": [
+        "¿Qué herramientas de análisis usa [Team Name]?",
+        "¿Cómo puede [Software Name] mejorar la estrategia de juego?",
+        "¿Cuáles son las características clave del análisis deportivo en 2025?"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "Entrenamiento Virtual",
+      "examples": [
+        "¿Qué sistemas de entrenamiento virtual se usan para [Sport Name]?",
+        "¿Qué tan efectivo es el entrenamiento VR para [Player Name]?",
+        "¿Cuáles son los últimos avances en entrenamiento virtual?"
+      ],
+      "icon": "calendar"
+    }
+  ],
+  "placeholder": "Pregunta sobre tecnología deportiva (ej.: '¿Cuáles son los últimos wearables para [Sport Name]?')",
+  "submitText": "Obtener información tecnológica",
+  "loadingText": "Procesando...",
+  "errorText": "Ocurrió un error al obtener los datos de tecnología. Por favor, inténtalo de nuevo.",
+  "tips": [
+    "Especifica el deporte o tipo de tecnología para obtener respuestas precisas.",
+    "Incluye marcas o equipos para obtener información detallada.",
+    "Pregunta por años recientes (ej.: 'en 2025') para información actualizada."
+  ]
+}

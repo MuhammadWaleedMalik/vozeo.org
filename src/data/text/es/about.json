@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "title": "Cobertura deportiva global con {website.name}",
+    "subtitle": "Te traemos las últimas noticias, resúmenes y análisis deportivos desde todos los rincones del mundo."
+  },
+  "mission": {
+    "title": "Nuestra misión",
+    "description": "{website.name} se dedica a ofrecer noticias deportivas completas, conectando a los aficionados de todo el mundo con actualizaciones en tiempo real, análisis expertos e historias exclusivas de más de 200 países."
+  },
+  "features": {
+    "title": "Lo que hace único a {website.name}",
+    "items": [
+      {
+        "id": 1,
+        "title": "Noticias mundiales",
+        "description": "Mantente informado con noticias de última hora y relatos de todos los deportes principales a nivel global.",
+        "icon": "news"
+      },
+      {
+        "id": 2,
+        "title": "Actualizaciones en vivo",
+        "description": "Mira resúmenes en vivo y análisis posteriores a los partidos de las mejores ligas y eventos del mundo.",
+        "icon": "video"
+      },
+      {
+        "id": 3,
+        "title": "Análisis en profundidad",
+        "description": "Explora estadísticas y tendencias detalladas con nuestras herramientas avanzadas de análisis deportivo.",
+        "icon": "stats"
+      },
+      {
+        "id": 4,
+        "title": "Comunidad de aficionados",
+        "description": "Únete a una red global de entusiastas del deporte para compartir y debatir tu pasión.",
+        "icon": "users"
+      },
+      {
+        "id": 5,
+        "title": "Alcance global",
+        "description": "Cubrimos {primaryColor1}200+ países{primaryColor1} y te acercamos el mundo del deporte.",
+        "icon": "globe"
+      },
+      {
+        "id": 6,
+        "title": "Momentos destacados instantáneos",
+        "description": "Captura y revive momentos clave con nuestra tecnología automática de resúmenes.",
+        "icon": "camera"
+      }
+    ]
+  },
+  "stats": {
+    "title": "Impacto global de {website.name}",
+    "items": [
+      {
+        "value": "200+",
+        "label": "Países cubiertos",
+        "percentage": 90
+      },
+      {
+        "value": "500M+",
+        "label": "Vistas mensuales",
+        "percentage": 85
+      },
+      {
+        "value": "50+",
+        "label": "Deportes cubiertos",
+        "percentage": 75
+      },
+      {
+        "value": "10K+",
+        "label": "Artículos diarios",
+        "percentage": 70
+      }
+    ]
+  },
+  "team": {
+    "title": "Nuestro equipo global",
+    "members": [
+   {
+        "name": "John Smith",
+        "role": "Chief Editor",
+        "image": "https://uploads-sportbusiness.imgix.net/uploads/2024/11/Miyamoto-headshot-landscape.png?auto=compress,format&crop=faces,entropy,edges&fit=crop&w=160&h=150"
+      },
+      {
+        "name": "Emma Johnson",
+        "role": "Sports Analyst",
+        "image": "https://uploads-sportbusiness.imgix.net/uploads/2024/09/RaShauna-headshot-v2.png?auto=compress,format&crop=faces,entropy,edges&fit=crop&w=160&h=150"
+      },
+      {
+        "name": "Alex Brown",
+        "role": "Video Producer",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvimUwV6Klnce5mN0H88MDegesoD30Kfv6Zw&s"
+      }
+       ]
+  }
+}

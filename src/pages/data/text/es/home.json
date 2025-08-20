@@ -1,0 +1,98 @@
+{
+  "content_set_1": {
+    "page1": {
+      "title": "BeIN retiene parte de la tarifa en disputa por selecciones de Ligue 1",
+      "description": "Según SportBusiness, BeIN Sports ha pagado solo el 75 por ciento de su última tarifa de derechos domésticos de la Ligue 1 debido a una disputa en curso con la Liga de Fútbol Profesional de Francia (LFP) sobre la selección de partidos, reteniendo 4,7 millones de euros (5,5 millones de dólares).",
+      "links": [
+        {
+          "text": "Comenzar",
+          "to": "/signup"
+        }
+      ]
+    },
+    "page2": {
+      "cards": [
+        {
+          "title": "Medios",
+          "description": "EXCLUSIVA: DAZN asegura los derechos de la Bundesliga en Japón",
+          "link": "/feature1",
+          "linkText": "Leer más"
+        },
+        {
+          "title": "Patrocinio y Marketing",
+          "description": "SLS asegura un acuerdo con Stake hasta el final de la temporada",
+          "link": "/feature2",
+          "linkText": "Leer más"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "Medios",
+        "description": "BBC regresa al ring con una alianza con Boxxer",
+        "link": "/streaming",
+        "linkText": "8 de agosto de 2025"
+      },
+      {
+        "title": "Análisis Deportivo",
+        "description": "Guinness inicia un trío de acuerdos de bebidas con Villa",
+        "link": "/analytics",
+        "linkText": "Explorar Datos"
+      },
+      {
+        "title": "Plataformas de Interacción con Fans",
+        "description": "Conecta con los fans a través de experiencias digitales interactivas",
+        "link": "/fan-engagement",
+        "linkText": "Unirse a la Comunidad"
+      }
+    ]
+  },
+  "content_set_2": {
+    "page1": {
+      "title": "Marcas de consumo impulsarán el crecimiento de patrocinios de equipos de F1",
+      "description": "Los expertos predicen que la nueva ola de marcas orientadas al consumidor que patrocinan la F1 a nivel central proporcionará una nueva oportunidad comercial para los equipos que operan en el automovilismo.",
+      "links": [
+        {
+          "text": "Explorar Ahora",
+          "to": "/quantum"
+        }
+      ]
+    },
+    "page2": {
+      "cards": [
+        {
+          "title": "Automovilismo",
+          "description": "EXCLUSIVA: Revolut en conversaciones avanzadas con Audi F1",
+          "link": "/ml-feature",
+          "linkText": "Saber Más"
+        },
+        {
+          "title": "Patrocinio",
+          "description": "EXCLUSIVA: El acuerdo con Hamilton marca el primero para Perplexity",
+          "link": "/cloud-feature",
+          "linkText": "Saber Más"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "Algoritmos Cuánticos",
+        "description": "Algoritmos avanzados para resolver problemas computacionales complejos",
+        "link": "/quantum-algorithms",
+        "linkText": "Descubrir Más"
+      },
+      {
+        "title": "Optimización de IA",
+        "description": "Optimiza flujos de trabajo con herramientas de automatización impulsadas por IA",
+        "link": "/ai-optimization",
+        "linkText": "Aprender Cómo"
+      },
+      {
+        "title": "Seguridad de Datos",
+        "description": "Protege tus datos con encriptación de IA de última generación",
+        "link": "/data-security",
+        "linkText": "Proteger Ahora"
+      }
+    ]
+  }
+}

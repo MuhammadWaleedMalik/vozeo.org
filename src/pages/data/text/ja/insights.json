@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "title": "インサイト - {website.name}",
+    "subtitle": "スポーツの世界からデータ駆動型の洞察とトレンドを解き明かします。"
+  },
+  "questionTypes": [
+    {
+      "title": "パフォーマンス指標",
+      "examples": [
+        "[Team Name] の最新の選手成績は？",
+        "今シーズンの [League Name] の得点ランキングトップ5を見せて。",
+        "[Player Name] の平均得点は？"
+      ],
+      "icon": "chart"
+    },
+    {
+      "title": "トレンド分析",
+      "examples": [
+        "2025年の [Sport Name] における新たなトレンドは？",
+        "過去5年間で [Team Name] の成績はどのように変化しましたか？",
+        "[Event Name] の予測結果は？"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "過去データ",
+      "examples": [
+        "[Year] 年の [Team Name] の試合結果は？",
+        "[Year] 年に [Tournament Name] を制したのは誰？",
+        "[Team Name] 対 [Opponent] の過去の勝率は？"
+      ],
+      "icon": "calendar"
+    }
+  ],
+  "placeholder": "スポーツのインサイトを聞く（例：「[Team Name] の最新成績は？」）",
+  "submitText": "インサイトを取得",
+  "loadingText": "分析中…",
+  "errorText": "インサイトの取得中にエラーが発生しました。もう一度お試しください。",
+  "tips": [
+    "正確なインサイトを得るためには、チーム名、選手名、またはリーグ名を具体的に入力してください。",
+    "関連データを得るには、期間（例：「今シーズン」）を含めてください。",
+    "「トレンド」や「成績」などのキーワードを使って質問を絞り込みましょう。"
+  ]
+}

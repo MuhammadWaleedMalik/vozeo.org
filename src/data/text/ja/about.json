@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "title": "{website.name} で世界のスポーツをカバー",
+    "subtitle": "世界中から最新のスポーツニュース、ハイライト、洞察をお届けします。"
+  },
+  "mission": {
+    "title": "私たちの使命",
+    "description": "{website.name} は包括的なスポーツニュースを提供し、リアルタイム更新、専門的な分析、200以上の国々からの独占記事で世界中のファンをつなぎます。"
+  },
+  "features": {
+    "title": "{website.name} の特長",
+    "items": [
+      {
+        "id": 1,
+        "title": "世界中のニュース",
+        "description": "世界中の主要スポーツからの速報ニュースやストーリーを常に把握できます。",
+        "icon": "news"
+      },
+      {
+        "id": 2,
+        "title": "ライブビデオ更新",
+        "description": "世界中のトップリーグやイベントからのハイライトや試合後の分析を視聴できます。",
+        "icon": "video"
+      },
+      {
+        "id": 3,
+        "title": "詳細分析",
+        "description": "高度なスポーツ分析ツールで詳細な統計や傾向を掘り下げます。",
+        "icon": "stats"
+      },
+      {
+        "id": 4,
+        "title": "ファンコミュニティ",
+        "description": "世界中のスポーツ愛好家とつながり、情熱を共有し議論しましょう。",
+        "icon": "users"
+      },
+      {
+        "id": 5,
+        "title": "グローバルリーチ",
+        "description": "{primaryColor1}200+ ヶ国{primaryColor1}をカバーし、スポーツの世界をあなたに届けます。",
+        "icon": "globe"
+      },
+      {
+        "id": 6,
+        "title": "瞬間ハイライト",
+        "description": "自動ハイライト技術で重要な瞬間をキャッチし再体験できます。",
+        "icon": "camera"
+      }
+    ]
+  },
+  "stats": {
+    "title": "{website.name} の世界的影響",
+    "items": [
+      {
+        "value": "200+",
+        "label": "カバーしている国",
+        "percentage": 90
+      },
+      {
+        "value": "500M+",
+        "label": "月間ビュー数",
+        "percentage": 85
+      },
+      {
+        "value": "50+",
+        "label": "対象スポーツ",
+        "percentage": 75
+      },
+      {
+        "value": "10K+",
+        "label": "毎日の記事数",
+        "percentage": 70
+      }
+    ]
+  },
+  "team": {
+    "title": "私たちのグローバルチーム",
+    "members": [
+   {
+        "name": "John Smith",
+        "role": "Chief Editor",
+        "image": "https://uploads-sportbusiness.imgix.net/uploads/2024/11/Miyamoto-headshot-landscape.png?auto=compress,format&crop=faces,entropy,edges&fit=crop&w=160&h=150"
+      },
+      {
+        "name": "Emma Johnson",
+        "role": "Sports Analyst",
+        "image": "https://uploads-sportbusiness.imgix.net/uploads/2024/09/RaShauna-headshot-v2.png?auto=compress,format&crop=faces,entropy,edges&fit=crop&w=160&h=150"
+      },
+      {
+        "name": "Alex Brown",
+        "role": "Video Producer",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvimUwV6Klnce5mN0H88MDegesoD30Kfv6Zw&s"
+      }
+       ]
+  }
+}

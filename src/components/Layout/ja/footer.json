@@ -1,0 +1,35 @@
+{
+  "brand": {
+    "nameAlt": "SportBusiness",
+    "slogan": ""
+  },
+  "sections": [
+    {
+      "links": [
+        { "path": "/about", "label": "私たちについて" },
+        { "path": "/privacy", "label": "プライバシーポリシー" },
+        { "path": "/cookies", "label": "クッキーポリシー" },
+        { "path": "/disclaimer", "label": "免責事項" },
+        { "path": "/terms", "label": "利用規約" },
+        { "path": "/contact-us", "label": "お問い合わせ" }
+      ]
+    }
+  ],
+  "social": {
+    "links": [
+      { "name": "facebook", "link": "#" },
+      { "name": "twitter", "link": "#" },
+      { "name": "youtube", "link": "#" },
+      { "name": "linkedin", "link": "#" }
+    ]
+  },
+  "copyright": {
+    "text": "©",
+    "year": "2025",
+    "company": "SBG株式会社またはその関連会社",
+    "rights": "全著作権所有",
+    "privacy": "プライバシーポリシー",
+    "cookies": "クッキーポリシー",
+    "terms": "利用規約"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "logoAlt": "{websiteName} 标志",
+  "nav": {
+    "media": "媒体",
+    "sponsorship": "赞助",
+    "insights": "洞察",
+    "news": "新闻",
+    "sports": "体育",
+    "tech": "科技",
+    "login": "登录",
+    "signup": "注册",
+    "logout": "退出登录"
+  },
+  "languageSelector": {
+    "heading": "语言",
+    "changeLanguageLabel": "切换语言"
+  }
+}

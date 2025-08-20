@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "title": "洞察 - {website.name}",
+    "subtitle": "解锁来自体育世界的数据驱动洞察和趋势。"
+  },
+  "questionTypes": [
+    {
+      "title": "表现指标",
+      "examples": [
+        "[Team Name] 最新的球员表现数据是什么？",
+        "显示本赛季 [League Name] 的前五名得分手。",
+        "[Player Name] 场均得分是多少？"
+      ],
+      "icon": "chart"
+    },
+    {
+      "title": "趋势分析",
+      "examples": [
+        "2025 年 [Sport Name] 的新兴趋势是什么？",
+        "[Team Name] 的表现在过去 5 年有何变化？",
+        "[Event Name] 的预测结果是什么？"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "历史数据",
+      "examples": [
+        "[Year] 年 [Team Name] 比赛的结果如何？",
+        "[Year] 年谁赢得了 [Tournament Name]？",
+        "[Team Name] 对阵 [Opponent] 的历史胜率是多少？"
+      ],
+      "icon": "calendar"
+    }
+  ],
+  "placeholder": "询问体育洞察（例如：“[Team Name] 的最新数据是什么？”）",
+  "submitText": "获取洞察",
+  "loadingText": "分析中…",
+  "errorText": "获取洞察时发生错误，请重试。",
+  "tips": [
+    "明确指定球队、球员或联赛名称以获得准确洞察。",
+    "包含时间范围（例如“本赛季”）以获取相关数据。",
+    "使用“趋势”或“数据”等关键词来优化查询。"
+  ]
+}

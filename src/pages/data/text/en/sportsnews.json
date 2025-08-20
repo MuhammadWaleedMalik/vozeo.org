@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "title": "Sports News - {website.name}",
+    "subtitle": "Stay updated with the latest news on famous athletes across all sports."
+  },
+  "questionTypes": [
+    {
+      "title": "Athlete Activities",
+      "examples": [
+        "What is [Athlete Name] doing today?",
+        "What are the latest updates on [Athlete Name] in [Sport Name]?",
+        "What recent events has [Team Name] been involved in?"
+      ],
+      "icon": "newspaper"
+    },
+    {
+      "title": "Achievements and Awards",
+      "examples": [
+        "What awards did [Athlete Name] win in 2025?",
+        "What are the latest achievements of [Team Name]?",
+        "Who won the [Award Name] this year?"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "Recent Highlights",
+      "examples": [
+        "What were the top moments for [Athlete Name] this week?",
+        "What are the latest highlights from [Sport Name] events?",
+        "What happened in [Event Name] on August 11, 2025?"
+      ],
+      "icon": "calendar"
+    }
+  ],
+  "placeholder": "Ask about athlete news (e.g., 'What is [Athlete Name] doing today?')",
+  "submitText": "Get News",
+  "loadingText": "Fetching News...",
+  "errorText": "An error occurred while retrieving news. Please try again.",
+  "tips": [
+    "Use specific athlete or team names for targeted news.",
+    "Include dates (e.g., 'today' or 'this week') for current updates.",
+    "Ask about events or awards for detailed coverage."
+  ]
+}

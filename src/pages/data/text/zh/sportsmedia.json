@@ -1,0 +1,54 @@
+{
+  "hero": {
+    "title": "Sports Media Assistant - {website.name}",
+    "subtitle": "Ask anything about sports news, events, schedules, and more. Get instant answers powered by our comprehensive sports database."
+  },
+  "questionTypes": [
+    {
+      "title": "Live Events",
+      "examples": [
+        "What games are happening today?",
+        "Is there any live football match right now?",
+        "Show me the schedule for NBA games this week"
+      ],
+      "icon": "calendar"
+    },
+    {
+      "title": "Team/Player Info",
+      "examples": [
+        "How is {team} performing this season?",
+        "What are the stats for {player}?",
+        "When is {player}'s next game?"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "News & Updates",
+      "examples": [
+        "What's the latest transfer news?",
+        "Any injuries reported today?",
+        "Show me recent news about {team}"
+      ],
+      "icon": "search"
+    },
+    {
+      "title": "Historical Data",
+      "examples": [
+        "Who won last year's championship?",
+        "What was the score when {team1} played {team2} last month?",
+        "Show me past winners of {tournament}"
+      ],
+      "icon": "clock"
+    }
+  ],
+  "placeholder": "Ask anything about sports media...",
+  "submitText": "Search",
+  "loadingText": "Searching...",
+  "errorText": "Sorry, we couldn't process your request. Please try again later.",
+  "tips": [
+    "Be specific with your questions for better results",
+    "Include team names, player names, or dates when relevant",
+    "Try asking about current events for the most up-to-date information",
+    "You can ask about schedules, scores, standings, and player stats"
+  ]
+}

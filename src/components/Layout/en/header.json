@@ -1,0 +1,18 @@
+{
+  "logoAlt": "{websiteName} Logo",
+  "nav": {
+    "media": "Media",
+    "sponsorship": "Sponsorship",
+    "insights": "Insights",
+    "news": "News",
+    "sports": "Sports",
+    "tech": "Tech",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout"
+  },
+  "languageSelector": {
+    "heading": "Languages",
+    "changeLanguageLabel": "Change Language"
+  }
+}

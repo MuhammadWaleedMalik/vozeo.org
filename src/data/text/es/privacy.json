@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "title": "Política de Privacidad - {website.name}",
+    "subtitle": "Conozca cómo protegemos su información personal y garantizamos su privacidad mientras utiliza nuestra plataforma."
+  },
+  "sections": [
+    {
+      "title": "Información que recopilamos",
+      "description": "Recopilamos información personal como su nombre, dirección de correo electrónico y datos de uso cuando visita {website.name} o interactúa con nuestros servicios. Esto puede incluir direcciones IP, tipo de navegador y páginas visitadas para mejorar la experiencia del usuario.",
+      "icon": "user"
+    },
+    {
+      "title": "Cómo utilizamos sus datos",
+      "description": "Los datos recopilados se utilizan para proporcionar, mantener y mejorar nuestros servicios de noticias deportivas, enviar actualizaciones y personalizar su experiencia. También podemos utilizarlos para fines de análisis y marketing con su consentimiento.",
+      "icon": "lock"
+    },
+    {
+      "title": "Cookies y seguimiento",
+      "description": "{website.name} utiliza cookies para mejorar la funcionalidad y rastrear la actividad del usuario. Puede gestionar sus preferencias de cookies a través de la configuración de su navegador. Nuestro uso de cookies cumple con las leyes de privacidad aplicables.",
+      "icon": "cookie"
+    },
+    {
+      "title": "Seguridad de los datos",
+      "description": "Implementamos medidas de seguridad estándar de la industria para proteger sus datos contra el acceso no autorizado, la pérdida o el uso indebido. Sin embargo, ninguna plataforma en línea es 100% segura y no podemos garantizar una protección absoluta.",
+      "icon": "shield"
+    },
+    {
+      "title": "Sus derechos y opciones",
+      "description": "Usted tiene derecho a acceder, corregir o eliminar sus datos personales. También puede optar por no recibir comunicaciones de marketing. Contáctenos en [support@{website.name}.com] para ejercer estos derechos.",
+      "icon": "user"
+    },
+    {
+      "title": "Cumplimiento de leyes",
+      "description": "{website.name} cumple con las regulaciones globales de privacidad, incluidas GDPR y CCPA, cuando corresponda. Actualizamos esta política para reflejar cambios en las leyes o nuestras prácticas.",
+      "icon": "shield"
+    }
+  ]
+}

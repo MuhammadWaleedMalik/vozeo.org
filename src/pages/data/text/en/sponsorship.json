@@ -1,0 +1,104 @@
+{
+  "hero": {
+    "title": "Partner with {website.name}",
+    "subtitle": "Reach millions of sports fans through our premium sponsorship opportunities"
+  },
+  "benefits": [
+    {
+      "title": "Targeted Exposure",
+      "description": "Connect with our highly engaged audience of sports enthusiasts who trust our content.",
+      "icon": "users"
+    },
+    {
+      "title": "Brand Alignment",
+      "description": "Associate your brand with premium sports content and authoritative journalism.",
+      "icon": "award"
+    },
+    {
+      "title": "Measurable Results",
+      "description": "Get detailed analytics to track the performance of your sponsorship.",
+      "icon": "chart"
+    },
+    {
+      "title": "Flexible Options",
+      "description": "Choose from various sponsorship packages tailored to your marketing goals.",
+      "icon": "briefcase"
+    },
+    {
+      "title": "Exclusive Opportunities",
+      "description": "Access unique sponsorship placements not available through standard advertising.",
+      "icon": "dollar"
+    },
+    {
+      "title": "Dedicated Support",
+      "description": "Work with our sponsorship team to maximize your campaign's effectiveness.",
+      "icon": "check"
+    }
+  ],
+  "packages": [
+    {
+      "name": "Bronze",
+      "price": "$5,000/month",
+      "features": [
+        "Logo placement in footer",
+        "Mention in monthly newsletter",
+        "5 sponsored social media posts",
+        "Basic analytics report"
+      ]
+    },
+    {
+      "name": "Silver",
+      "price": "$10,000/month",
+      "features": [
+        "Sidebar banner ad",
+        "Sponsored content section",
+        "10 social media posts",
+        "Mid-month newsletter feature",
+        "Enhanced analytics",
+        "Quarterly strategy session"
+      ],
+      "recommended": true
+    },
+    {
+      "name": "Gold",
+      "price": "$20,000/month",
+      "features": [
+        "Homepage banner placement",
+        "Dedicated sponsor page",
+        "20 social media posts",
+        "Weekly newsletter feature",
+        "Premium content sponsorship",
+        "Detailed analytics dashboard",
+        "Monthly strategy meetings",
+        "Exclusive event invitations"
+      ]
+    }
+  ],
+  "form": {
+    "nameLabel": "Your Name",
+    "emailLabel": "Email Address",
+    "companyLabel": "Company Name",
+    "packageLabel": "Package Interest",
+    "messageLabel": "Your Message",
+    "submitText": "Submit Sponsorship Inquiry",
+    "successMessage": "Thank you for your interest! Our sponsorship team will contact you shortly."
+  },
+  "stats": [
+    {
+      "value": "1M+",
+      "label": "Monthly Visitors"
+    },
+    {
+      "value": "500K+",
+      "label": "Social Followers"
+    },
+    {
+      "value": "80%",
+      "label": "Repeat Visitors"
+    },
+    {
+      "value": "25-44",
+      "label": "Primary Audience Age"
+    }
+  ]
+}

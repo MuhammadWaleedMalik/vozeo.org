@@ -1,0 +1,35 @@
+{
+  "brand": {
+    "nameAlt": "SportBusiness",
+    "slogan": ""
+  },
+  "sections": [
+    {
+      "links": [
+        { "path": "/about", "label": "Sobre nosotros" },
+        { "path": "/privacy", "label": "Política de privacidad" },
+        { "path": "/cookies", "label": "Política de cookies" },
+        { "path": "/disclaimer", "label": "Descargo de responsabilidad" },
+        { "path": "/terms", "label": "Términos y condiciones" },
+        { "path": "/contact-us", "label": "Contáctenos" }
+      ]
+    }
+  ],
+  "social": {
+    "links": [
+      { "name": "facebook", "link": "#" },
+      { "name": "twitter", "link": "#" },
+      { "name": "youtube", "link": "#" },
+      { "name": "linkedin", "link": "#" }
+    ]
+  },
+  "copyright": {
+    "text": "©",
+    "year": "2025",
+    "company": "SBG Companies Limited o sus empresas afiliadas",
+    "rights": "Todos los derechos reservados",
+    "privacy": "Política de privacidad",
+    "cookies": "Política de cookies",
+    "terms": "Términos de servicio"
+  }
+}

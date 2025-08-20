@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "title": "Insights - {website.name}",
+    "subtitle": "Unlock data-driven insights and trends from the world of sports."
+  },
+  "questionTypes": [
+    {
+      "title": "Performance Metrics",
+      "examples": [
+        "What are the latest player performance stats for [Team Name]?",
+        "Show me the top 5 scorers in [League Name] this season.",
+        "What is the average points per game for [Player Name]?"
+      ],
+      "icon": "chart"
+    },
+    {
+      "title": "Trend Analysis",
+      "examples": [
+        "What are the emerging trends in [Sport Name] for 2025?",
+        "How has [Team Name]'s performance changed over the last 5 years?",
+        "What are the predicted outcomes for [Event Name]?"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "Historical Data",
+      "examples": [
+        "What were the results of [Team Name] matches in [Year]?",
+        "Who won the [Tournament Name] in [Year]?",
+        "What is the historical win rate for [Team Name] vs [Opponent]?"
+      ],
+      "icon": "calendar"
+    }
+  ],
+  "placeholder": "Ask about sports insights (e.g., 'What are the latest stats for [Team Name]?')",
+  "submitText": "Get Insights",
+  "loadingText": "Analyzing...",
+  "errorText": "An error occurred while fetching insights. Please try again.",
+  "tips": [
+    "Be specific with team names, players, or leagues for accurate insights.",
+    "Include time frames (e.g., 'this season') for relevant data.",
+    "Use keywords like 'trends' or 'stats' to refine your query."
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "hero": {
+    "title": "与 {website.name} 合作",
+    "subtitle": "通过我们的优质赞助机会触达数百万体育迷"
+  },
+  "benefits": [
+    {
+      "title": "精准曝光",
+      "description": "与高度参与、信任我们内容的体育爱好者建立联系。",
+      "icon": "users"
+    },
+    {
+      "title": "品牌契合",
+      "description": "将您的品牌与优质体育内容和权威新闻报道相结合。",
+      "icon": "award"
+    },
+    {
+      "title": "可衡量的结果",
+      "description": "获取详细分析以跟踪您的赞助表现。",
+      "icon": "chart"
+    },
+    {
+      "title": "灵活选择",
+      "description": "从多种符合您营销目标的赞助套餐中选择。",
+      "icon": "briefcase"
+    },
+    {
+      "title": "独家机会",
+      "description": "获取标准广告无法提供的独特赞助位置。",
+      "icon": "dollar"
+    },
+    {
+      "title": "专属支持",
+      "description": "与我们的赞助团队合作，最大化您的活动效果。",
+      "icon": "check"
+    }
+  ],
+  "packages": [
+    {
+      "name": "铜牌",
+      "price": "$5,000/月",
+      "features": [
+        "页脚展示徽标",
+        "月度通讯中提及",
+        "5 条赞助社交媒体帖子",
+        "基础分析报告"
+      ]
+    },
+    {
+      "name": "银牌",
+      "price": "$10,000/月",
+      "features": [
+        "侧边栏横幅广告",
+        "赞助内容板块",
+        "10 条社交媒体帖子",
+        "月中通讯专题",
+        "增强分析",
+        "季度策略会议"
+      ],
+      "recommended": true
+    },
+    {
+      "name": "金牌",
+      "price": "$20,000/月",
+      "features": [
+        "主页横幅广告",
+        "专属赞助页面",
+        "20 条社交媒体帖子",
+        "每周通讯专题",
+        "优质内容赞助",
+        "详细分析仪表板",
+        "每月策略会议",
+        "独家活动邀请"
+      ]
+    }
+  ],
+  "form": {
+    "nameLabel": "您的姓名",
+    "emailLabel": "电子邮箱地址",
+    "companyLabel": "公司名称",
+    "packageLabel": "感兴趣的套餐",
+    "messageLabel": "您的留言",
+    "submitText": "提交赞助咨询",
+    "successMessage": "感谢您的关注！我们的赞助团队将尽快与您联系。"
+  },
+  "stats": [
+    {
+      "value": "1M+",
+      "label": "每月访客"
+    },
+    {
+      "value": "500K+",
+      "label": "社交媒体粉丝"
+    },
+    {
+      "value": "80%",
+      "label": "回访用户"
+    },
+    {
+      "value": "25-44",
+      "label": "主要受众年龄"
+    }
+  ]
+}

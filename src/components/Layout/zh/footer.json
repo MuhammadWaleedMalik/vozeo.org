@@ -1,0 +1,35 @@
+{
+  "brand": {
+    "nameAlt": "SportBusiness",
+    "slogan": ""
+  },
+  "sections": [
+    {
+      "links": [
+        { "path": "/about", "label": "关于我们" },
+        { "path": "/privacy", "label": "隐私政策" },
+        { "path": "/cookies", "label": "Cookie 政策" },
+        { "path": "/disclaimer", "label": "免责声明" },
+        { "path": "/terms", "label": "条款与条件" },
+        { "path": "/contact-us", "label": "联系我们" }
+      ]
+    }
+  ],
+  "social": {
+    "links": [
+      { "name": "facebook", "link": "#" },
+      { "name": "twitter", "link": "#" },
+      { "name": "youtube", "link": "#" },
+      { "name": "linkedin", "link": "#" }
+    ]
+  },
+  "copyright": {
+    "text": "©",
+    "year": "2025",
+    "company": "SBG公司或其关联公司",
+    "rights": "版权所有",
+    "privacy": "隐私政策",
+    "cookies": "Cookies 政策",
+    "terms": "服务条款"
+  }
+}

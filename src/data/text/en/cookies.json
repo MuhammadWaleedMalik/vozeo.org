@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "title": "Cookie Policy - {website.name}",
+    "subtitle": "Understand how we use cookies to enhance your experience on our sports news platform."
+  },
+  "sections": [
+    {
+      "title": "What Are Cookies?",
+      "description": "Cookies are small text files stored on your device when you visit {website.name}. They help us remember your preferences, improve site performance, and provide personalized content.",
+      "icon": "cookie"
+    },
+    {
+      "title": "How We Use Cookies",
+      "description": "We use cookies for essential site functions, analytics to track usage patterns, and advertising to deliver relevant sports news promotions. Some cookies are set by third-party services.",
+      "icon": "info"
+    },
+    {
+      "title": "Your Consent",
+      "description": "By using {website.name}, you consent to our use of cookies as described. You can withdraw consent by adjusting your browser settings or using our cookie management tool.",
+      "icon": "settings"
+    },
+    {
+      "title": "Data Security",
+      "description": "We protect cookie data with industry-standard security measures. However, we cannot guarantee absolute security, and you should be aware of potential risks when sharing data online.",
+      "icon": "shield"
+    }
+  ]
+}

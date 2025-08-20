@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "title": "Descargo de responsabilidad - {website.name}",
+    "subtitle": "Información legal importante sobre el uso de nuestra plataforma de noticias deportivas."
+  },
+  "sections": [
+    {
+      "title": "Exactitud del contenido",
+      "description": "El contenido proporcionado en {website.name} es solo para fines informativos generales. Aunque nos esforzamos por garantizar la precisión de las noticias y actualizaciones deportivas, no ofrecemos garantías sobre la integridad, fiabilidad o puntualidad de la información. Los usuarios deben verificar los datos críticos de forma independiente.",
+      "icon": "alert"
+    },
+    {
+      "title": "Enlaces de terceros",
+      "description": "{website.name} puede contener enlaces a sitios web o recursos de terceros. No somos responsables del contenido, las políticas de privacidad o las prácticas de estos sitios externos. El acceso a estos enlaces es bajo su propio riesgo.",
+      "icon": "link"
+    },
+    {
+      "title": "Limitación de responsabilidad",
+      "description": "{website.name} y sus afiliados no serán responsables de daños directos, indirectos, incidentales o consecuentes que surjan del uso de nuestra plataforma, incluidos, entre otros, errores en la cobertura de noticias o problemas técnicos. Este descargo se aplica en la máxima medida permitida por la ley.",
+      "icon": "shield"
+    },
+    {
+      "title": "Responsabilidad del usuario",
+      "description": "Los usuarios son responsables de sus interacciones con la plataforma {website.name}, incluidos comentarios, envíos y contenido compartido. Nos reservamos el derecho de moderar o eliminar contenido que viole nuestros términos de servicio o leyes aplicables.",
+      "icon": "alert"
+    }
+  ]
+}

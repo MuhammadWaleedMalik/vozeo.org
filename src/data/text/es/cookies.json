@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "title": "Política de Cookies - {website.name}",
+    "subtitle": "Entienda cómo utilizamos cookies para mejorar su experiencia en nuestra plataforma de noticias deportivas."
+  },
+  "sections": [
+    {
+      "title": "¿Qué son las Cookies?",
+      "description": "Las cookies son pequeños archivos de texto que se almacenan en su dispositivo cuando visita {website.name}. Nos ayudan a recordar sus preferencias, mejorar el rendimiento del sitio y ofrecer contenido personalizado.",
+      "icon": "cookie"
+    },
+    {
+      "title": "Cómo Usamos las Cookies",
+      "description": "Usamos cookies para funciones esenciales del sitio, análisis para rastrear patrones de uso y publicidad para ofrecer promociones relevantes de noticias deportivas. Algunas cookies son establecidas por servicios de terceros.",
+      "icon": "info"
+    },
+    {
+      "title": "Su Consentimiento",
+      "description": "Al usar {website.name}, usted acepta nuestro uso de cookies según lo descrito. Puede retirar su consentimiento ajustando la configuración de su navegador o usando nuestra herramienta de gestión de cookies.",
+      "icon": "settings"
+    },
+    {
+      "title": "Seguridad de Datos",
+      "description": "Protegemos los datos de cookies con medidas de seguridad de estándar industrial. Sin embargo, no podemos garantizar una seguridad absoluta, y debe ser consciente de los posibles riesgos al compartir datos en línea.",
+      "icon": "shield"
+    }
+  ]
+}

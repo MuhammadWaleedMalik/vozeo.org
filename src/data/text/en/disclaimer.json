@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "title": "Disclaimer - {website.name}",
+    "subtitle": "Important legal information regarding the use of our sports news platform."
+  },
+  "sections": [
+    {
+      "title": "Accuracy of Content",
+      "description": "The content provided on {website.name} is for general informational purposes only. While we strive to ensure the accuracy of sports news and updates, we make no warranties or guarantees regarding the completeness, reliability, or timeliness of the information. Users should verify critical data independently.",
+      "icon": "alert"
+    },
+    {
+      "title": "Third-Party Links",
+      "description": "{website.name} may contain links to third-party websites or resources. We are not responsible for the content, privacy policies, or practices of these external sites. Accessing these links is at your own risk.",
+      "icon": "link"
+    },
+    {
+      "title": "Limitation of Liability",
+      "description": "{website.name} and its affiliates shall not be liable for any direct, indirect, incidental, or consequential damages arising from the use of our platform, including but not limited to errors in news reporting or technical issues. This disclaimer applies to the fullest extent permitted by law.",
+      "icon": "shield"
+    },
+    {
+      "title": "User Responsibility",
+      "description": "Users are responsible for their interactions with the {website.name} platform, including comments, submissions, and shared content. We reserve the right to moderate or remove content that violates our terms of service or applicable laws.",
+      "icon": "alert"
+    }
+  ]
+}

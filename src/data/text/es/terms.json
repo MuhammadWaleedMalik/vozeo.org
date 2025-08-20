@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "title": "Términos de Servicio - {website.name}",
+    "subtitle": "Las reglas y directrices para utilizar eficazmente nuestra plataforma de noticias deportivas."
+  },
+  "sections": [
+    {
+      "title": "Aceptación de los Términos",
+      "description": "Al acceder o utilizar {website.name}, usted acepta quedar sujeto a estos Términos de Servicio. Si no está de acuerdo, por favor, absténgase de utilizar nuestra plataforma.",
+      "icon": "file"
+    },
+    {
+      "title": "Cuentas de Usuario",
+      "description": "Es posible que necesite crear una cuenta para acceder a ciertas funciones. Usted es responsable de mantener la confidencialidad de su cuenta y contraseña, así como de todas las actividades que ocurran bajo su cuenta.",
+      "icon": "user"
+    },
+    {
+      "title": "Uso del Contenido",
+      "description": "Todo el contenido en {website.name}, incluidos artículos de noticias, videos e imágenes, es propiedad nuestra o de nuestros licenciantes. No puede reproducir, distribuir o modificar este contenido sin consentimiento previo por escrito.",
+      "icon": "file"
+    },
+    {
+      "title": "Disponibilidad del Servicio",
+      "description": "{website.name} se esfuerza por ofrecer un servicio ininterrumpido, pero no nos hacemos responsables de interrupciones o caídas. Podemos realizar mantenimiento o actualizaciones a nuestra discreción.",
+      "icon": "clock"
+    },
+    {
+      "title": "Terminación",
+      "description": "Nos reservamos el derecho de suspender o terminar su acceso a {website.name} si viola estos términos. La terminación puede producirse sin previo aviso en casos de infracciones graves.",
+      "icon": "x"
+    },
+    {
+      "title": "Ley Aplicable",
+      "description": "Estos Términos de Servicio se rigen por las leyes de [Su Jurisdicción]. Cualquier disputa se resolverá en los tribunales de [Su Jurisdicción].",
+      "icon": "shield"
+    }
+  ]
+}

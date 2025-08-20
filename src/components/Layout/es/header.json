@@ -1,0 +1,19 @@
+{
+  "logoAlt": "Logotipo de {websiteName}",
+  "nav": {
+    "media": "Medios",
+    "sponsorship": "Patrocinio",
+    "insights": "Perspectivas",
+    "news": "Noticias",
+    "sports": "Deportes",
+    "tech": "Tecnología",
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "logout": "Cerrar sesión"
+  },
+  "languageSelector": {
+    "heading": "Idiomas",
+    "changeLanguageLabel": "Cambiar idioma"
+  }
+}
+  

@@ -1,0 +1,98 @@
+{
+  "content_set_1": {
+    "page1": {
+      "title": "BeIN因法甲联赛选择权争议扣留部分费用",
+      "description": "据SportBusiness了解，BeIN Sports仅支付了最新法甲国内转播权费用的75%，因与法国职业足球联盟（LFP）在比赛选择权上的持续争议，扣留了470万欧元（550万美元）。",
+      "links": [
+        {
+          "text": "开始使用",
+          "to": "/signup"
+        }
+      ]
+    },
+    "page2": {
+      "cards": [
+        {
+          "title": "媒体",
+          "description": "独家：DAZN获得日本德甲转播权",
+          "link": "/feature1",
+          "linkText": "阅读更多"
+        },
+        {
+          "title": "赞助与营销",
+          "description": "SLS与Stake达成赛季末赞助协议",
+          "link": "/feature2",
+          "linkText": "阅读更多"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "媒体",
+        "description": "BBC与Boxxer合作重返拳击赛场",
+        "link": "/streaming",
+        "linkText": "2025年8月8日"
+      },
+      {
+        "title": "体育分析",
+        "description": "吉尼斯启动维拉三项饮料交易",
+        "link": "/analytics",
+        "linkText": "探索数据"
+      },
+      {
+        "title": "粉丝互动平台",
+        "description": "通过互动数字体验与粉丝建立联系",
+        "link": "/fan-engagement",
+        "linkText": "加入社区"
+      }
+    ]
+  },
+  "content_set_2": {
+    "page1": {
+      "title": "消费品牌预计将推动F1车队赞助增长",
+      "description": "专家预测，面向消费者的品牌在F1核心层面赞助的新浪潮将为参与赛车运动的车队提供新的商业机会。",
+      "links": [
+        {
+          "text": "立即探索",
+          "to": "/quantum"
+        }
+      ]
+    },
+    "page2": {
+      "cards": [
+        {
+          "title": "赛车运动",
+          "description": "独家：Revolut与奥迪F1进行深入谈判",
+          "link": "/ml-feature",
+          "linkText": "了解更多"
+        },
+        {
+          "title": "赞助",
+          "description": "独家：汉密尔顿交易标志着Perplexity的首次合作",
+          "link": "/cloud-feature",
+          "linkText": "了解更多"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "量子算法",
+        "description": "解决复杂计算问题的高级算法",
+        "link": "/quantum-algorithms",
+        "linkText": "发现更多"
+      },
+      {
+        "title": "人工智能优化",
+        "description": "使用人工智能驱动的自动化工具优化工作流程",
+        "link": "/ai-optimization",
+        "linkText": "了解方法"
+      },
+      {
+        "title": "数据安全",
+        "description": "使用尖端人工智能加密技术保护您的数据",
+        "link": "/data-security",
+        "linkText": "立即保护"
+      }
+    ]
+  }
+}

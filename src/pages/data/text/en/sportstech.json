@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "title": "Sports Technology - {website.name}",
+    "subtitle": "Explore the latest innovations and technologies shaping the future of sports."
+  },
+  "questionTypes": [
+    {
+      "title": "Wearable Technology",
+      "examples": [
+        "What are the latest wearable devices for [Sport Name]?",
+        "How does [Device Name] track player performance?",
+        "What are the benefits of wearables in [Team Name] training?"
+      ],
+      "icon": "cpu"
+    },
+    {
+      "title": "Analytics Software",
+      "examples": [
+        "Which analytics tools are used by [Team Name]?",
+        "How can [Software Name] improve game strategy?",
+        "What are the key features of sports analytics in 2025?"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "Virtual Training",
+      "examples": [
+        "What virtual training systems are used for [Sport Name]?",
+        "How effective is VR training for [Player Name]?",
+        "What are the latest advancements in virtual coaching?"
+      ],
+      "icon": "calendar"
+    }
+  ],
+  "placeholder": "Ask about sports technology (e.g., 'What are the latest wearables for [Sport Name]?')",
+  "submitText": "Get Technology Info",
+  "loadingText": "Processing...",
+  "errorText": "An error occurred while retrieving technology data. Please try again.",
+  "tips": [
+    "Specify the sport or technology type for precise answers.",
+    "Include brand names or teams for detailed insights.",
+    "Ask about recent years (e.g., 'in 2025') for up-to-date info."
+  ]
+}   

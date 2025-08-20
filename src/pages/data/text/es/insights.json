@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "title": "Perspectivas - {website.name}",
+    "subtitle": "Descubre análisis y tendencias basados en datos del mundo del deporte."
+  },
+  "questionTypes": [
+    {
+      "title": "Métricas de rendimiento",
+      "examples": [
+        "¿Cuáles son las últimas estadísticas de rendimiento de los jugadores de [Team Name]?",
+        "Muéstrame los 5 máximos goleadores en [League Name] esta temporada.",
+        "¿Cuál es el promedio de puntos por partido de [Player Name]?"
+      ],
+      "icon": "chart"
+    },
+    {
+      "title": "Análisis de tendencias",
+      "examples": [
+        "¿Cuáles son las tendencias emergentes en [Sport Name] para 2025?",
+        "¿Cómo ha cambiado el rendimiento de [Team Name] en los últimos 5 años?",
+        "¿Cuáles son los resultados previstos para [Event Name]?"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "Datos históricos",
+      "examples": [
+        "¿Cuáles fueron los resultados de los partidos de [Team Name] en [Year]?",
+        "¿Quién ganó el [Tournament Name] en [Year]?",
+        "¿Cuál es el porcentaje histórico de victorias de [Team Name] contra [Opponent]?"
+      ],
+      "icon": "calendar"
+    }
+  ],
+  "placeholder": "Pregunta sobre perspectivas deportivas (ej.: '¿Cuáles son las últimas estadísticas de [Team Name]?')",
+  "submitText": "Obtener perspectivas",
+  "loadingText": "Analizando...",
+  "errorText": "Se produjo un error al obtener las perspectivas. Por favor, inténtalo de nuevo.",
+  "tips": [
+    "Sé específico con los nombres de equipos, jugadores o ligas para obtener resultados precisos.",
+    "Incluye marcos temporales (ej.: 'esta temporada') para obtener datos relevantes.",
+    "Usa palabras clave como 'tendencias' o 'estadísticas' para refinar tu consulta."
+  ]
+}

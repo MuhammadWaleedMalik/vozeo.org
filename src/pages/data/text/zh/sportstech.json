@@ -1,0 +1,44 @@
+{
+  "hero": {
+    "title": "体育科技 - {website.name}",
+    "subtitle": "探索塑造体育未来的最新创新与技术。"
+  },
+  "questionTypes": [
+    {
+      "title": "可穿戴技术",
+      "examples": [
+        "最新的 [Sport Name] 可穿戴设备有哪些？",
+        "[Device Name] 如何跟踪球员表现？",
+        "可穿戴设备在 [Team Name] 训练中的好处是什么？"
+      ],
+      "icon": "cpu"
+    },
+    {
+      "title": "分析软件",
+      "examples": [
+        "[Team Name] 使用哪些分析工具？",
+        "[Software Name] 如何提升比赛策略？",
+        "2025 年体育分析的关键功能是什么？"
+      ],
+      "icon": "info"
+    },
+    {
+      "title": "虚拟训练",
+      "examples": [
+        "哪些虚拟训练系统用于 [Sport Name]？",
+        "VR 训练对 [Player Name] 有多有效？",
+        "虚拟教练的最新进展有哪些？"
+      ],
+      "icon": "calendar"
+    }
+  ],
+  "placeholder": "询问体育科技（例如：“最新的 [Sport Name] 可穿戴设备有哪些？”）",
+  "submitText": "获取技术信息",
+  "loadingText": "处理中...",
+  "errorText": "检索技术数据时出错。请重试。",
+  "tips": [
+    "指定运动类型或技术类型以获得准确答案。",
+    "包含品牌名称或球队以获取详细见解。",
+    "询问最近几年（例如“2025 年”）以获取最新信息。"
+  ]
+}

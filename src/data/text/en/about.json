@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "title": "Global Sports Coverage with {website.name}",
+    "subtitle": "Bringing you the latest sports news, highlights, and insights from every corner of the world."
+  },
+  "mission": {
+    "title": "Our Mission",
+    "description": "{website.name} is dedicated to delivering comprehensive sports news, connecting fans globally with real-time updates, expert analysis, and exclusive stories from over 200 countries."
+  },
+  "features": {
+    "title": "What Sets {website.name} Apart",
+    "items": [
+      {
+        "id": 1,
+        "title": "Worldwide News",
+        "description": "Stay updated with breaking news and stories from every major sport across the globe.",
+        "icon": "news"
+      },
+      {
+        "id": 2,
+        "title": "Live Video Updates",
+        "description": "Watch live highlights and post-match analysis from top leagues and events worldwide.",
+        "icon": "video"
+      },
+      {
+        "id": 3,
+        "title": "In-Depth Analytics",
+        "description": "Dive into detailed stats and trends with our advanced sports analytics tools.",
+        "icon": "stats"
+      },
+      {
+        "id": 4,
+        "title": "Fan Community",
+        "description": "Join a global network of sports enthusiasts to share and discuss your passion.",
+        "icon": "users"
+      },
+      {
+        "id": 5,
+        "title": "Global Reach",
+        "description": "Covering {primaryColor1}200+ countries{primaryColor1}, we bring the world of sports to you.",
+        "icon": "globe"
+      },
+      {
+        "id": 6,
+        "title": "Instant Highlights",
+        "description": "Capture and relive key moments with our automated highlight technology.",
+        "icon": "camera"
+      }
+    ]
+  },
+  "stats": {
+    "title": "{website.name} Impact Globally",
+    "items": [
+      {
+        "value": "200+",
+        "label": "Countries Covered",
+        "percentage": 90
+      },
+      {
+        "value": "500M+",
+        "label": "Monthly Views",
+        "percentage": 85
+      },
+      {
+        "value": "50+",
+        "label": "Sports Covered",
+        "percentage": 75
+      },
+      {
+        "value": "10K+",
+        "label": "Daily Articles",
+        "percentage": 70
+      }
+    ]
+  },
+  "team": {
+    "title": "Our Global Team",
+    "members": [
+      {
+        "name": "John Smith",
+        "role": "Chief Editor",
+        "image": "https://uploads-sportbusiness.imgix.net/uploads/2024/11/Miyamoto-headshot-landscape.png?auto=compress,format&crop=faces,entropy,edges&fit=crop&w=160&h=150"
+      },
+      {
+        "name": "Emma Johnson",
+        "role": "Sports Analyst",
+        "image": "https://uploads-sportbusiness.imgix.net/uploads/2024/09/RaShauna-headshot-v2.png?auto=compress,format&crop=faces,entropy,edges&fit=crop&w=160&h=150"
+      },
+      {
+        "name": "Alex Brown",
+        "role": "Video Producer",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvimUwV6Klnce5mN0H88MDegesoD30Kfv6Zw&s"
+      }
+    ]
+  }
+}

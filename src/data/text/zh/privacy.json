@@ -1,0 +1,38 @@
+{
+  "hero": {
+    "title": "隐私政策 - {website.name}",
+    "subtitle": "了解我们如何保护您的个人信息，并在您使用我们的平台时保障您的隐私。"
+  },
+  "sections": [
+    {
+      "title": "我们收集的信息",
+      "description": "当您访问 {website.name} 或与我们的服务互动时，我们会收集您的个人信息，例如姓名、电子邮箱地址和使用数据。这可能包括 IP 地址、浏览器类型和访问的页面，以提升用户体验。",
+      "icon": "user"
+    },
+    {
+      "title": "我们如何使用您的数据",
+      "description": "我们收集的数据用于提供、维护和改进我们的体育新闻服务、发送更新以及个性化您的体验。经您同意，我们还可能将其用于分析和营销目的。",
+      "icon": "lock"
+    },
+    {
+      "title": "Cookies 与跟踪",
+      "description": "{website.name} 使用 cookies 来增强功能并跟踪用户活动。您可以通过浏览器设置管理 cookies 偏好。我们对 cookies 的使用遵守相关隐私法律。",
+      "icon": "cookie"
+    },
+    {
+      "title": "数据安全",
+      "description": "我们采用行业标准的安全措施来保护您的数据免受未经授权的访问、丢失或滥用。然而，没有任何在线平台是 100% 安全的，我们无法保证绝对的保护。",
+      "icon": "shield"
+    },
+    {
+      "title": "您的权利和选择",
+      "description": "您有权访问、更正或删除您的个人数据。您还可以选择退出营销通信。请通过 [support@{website.name}.com] 与我们联系以行使这些权利。",
+      "icon": "user"
+    },
+    {
+      "title": "遵守法律",
+      "description": "{website.name} 遵守全球隐私法规，包括适用情况下的 GDPR 和 CCPA。我们会根据法律或实践的变化更新本政策。",
+      "icon": "shield"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "content_set_1": {
+    "page1": {
+      "title": "BeIN withholds slice of fee in Ligue 1 picks row",
+      "description": "BeIN Sports has only paid 75 per cent of its latest Ligue 1 domestic rights fee in an ongoing row with France’s Professional Football League (LFP) over match picks, retaining €4.7m ($5.5m), SportBusiness understands.",
+      "links": [
+        {
+          "text": "Get Started",
+          "to": "/signup"
+        }
+      ]
+    },  
+    "page2": {
+      "cards": [
+        {
+          "title": "Media",
+          "description": "EXCLUSIVE: DAZN bags Bundesliga rights in Japan",
+          "link": "/feature1",
+          "linkText": "Read more"
+        },
+        {
+          "title": "Sponsorship & Marketing",
+          "description": "SLS secures Stake deal until end of season",
+          "link": "/feature2",
+          "linkText": "Read more"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "Media",
+        "description": "BBC back in the ring with Boxxer tie-up",
+        "link": "/streaming",
+        "linkText": "8 August 2025"
+      },
+      {
+        "title": "Sports Analytics",
+        "description": "Guinness kicks off trio of Villa beverage deals.",
+        "link": "/analytics",
+        "linkText": "Explore Data"
+      },
+      {
+        "title": "Fan Engagement Platforms",
+        "description": "Connect with fans through interactive digital experiences.",
+        "link": "/fan-engagement",
+        "linkText": "Join the Community"
+      }
+    ]
+  },
+  "content_set_2": {
+    "page1": {
+      "title": "Consumer brands predicted to drive F1 team sponsor growth",
+      "description": "Experts have predicted the fresh wave of consumer-facing brands sponsoring F1 at a central level will provide a new commercial opportunity for the teams operating in the motorsport.",
+      "links": [
+        {
+          "text": "Explore Now",
+          "to": "/quantum"
+        }
+      ]
+    },
+    "page2": {
+      "cards": [
+        {
+          "title": "MotorSport",
+          "description": "EXCLUSIVE: Revolut in advanced Audi F1 talks.",
+          "link": "/ml-feature",
+          "linkText": "Learn More"
+        },
+        {
+          "title": "Sponsership",
+          "description": "EXCLUSIVE: Hamilton deal marks first for Perplexity",
+          "link": "/cloud-feature",
+          "linkText": "Learn More"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "Quantum Algorithms",
+        "description": "Advanced algorithms for solving complex computational problems.",
+        "link": "/quantum-algorithms",
+        "linkText": "Discover More"
+      },
+      {
+        "title": "AI Optimization",
+        "description": "Optimize workflows with AI-driven automation tools.",
+        "link": "/ai-optimization",
+        "linkText": "Learn How"
+      },
+      {
+        "title": "Data Security",
+        "description": "Protect your data with cutting-edge AI encryption.",
+        "link": "/data-security",
+        "linkText": "Secure Now"
+      }
+    ]
+  },
+  "content_set_3": {
+    "page1": {
+      "title": "Disney+, EBU land UWCL rights deals in Europe",
+      "description": "The Uefa Women’s Champions League will be streamed across Europe to Disney+ subscribers during the 2025-30 cycle, while a European Broadcasting Union (EBU) deal will ensure a level of free-to-air exposure, SportBusiness understands",
+      "links": [
+        {
+          "text": "Discover More",
+          "to": "/fintech"
+        }
+      ]
+    },
+    "page2": {
+      "cards": [
+        {
+          "title": "Media",
+          "description": "Uefa invites Euro 2028 betting sponsor bids",
+          "link": "/blockchain",
+          "linkText": "Read More"
+        },
+        {
+          "title": "Sponsership",
+          "description": "BeIN renews UWCL as part of men’s club rights deal",
+          "link": "/wallets",
+          "linkText": "Read More"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "Mobile Banking",
+        "description": "Access banking services anytime, anywhere with our mobile app.",
+        "link": "/mobile-banking",
+        "linkText": "Try Now"
+      },
+      {
+        "title": "Fraud Detection",
+        "description": "AI-powered fraud detection for secure transactions.",
+        "link": "/fraud-detection",
+        "linkText": "Learn More"
+      },
+      {
+        "title": "Investment Tools",
+        "description": "Smart tools for managing investments and portfolios.",
+        "link": "/investment-tools",
+        "linkText": "Start Investing"
+      }
+    ]
+  },
+  "content_set_4": {
+    "page1": {
+      "title": "YouTube gets global free-to-view rights to NFL game",
+      "description": "The National Football League’s return to Brazil in September will make history as the first game to be streamed exclusively live on YouTube in its entirety.",
+      "links": [
+        {
+          "text": "Learn How",
+          "to": "/telemedicine"
+        }
+      ]
+    },
+    "page2": {
+      "cards": [
+        {
+          "title": "Media",
+          "description": "Booking.com signs joint NBA, WNBA sponsorship",
+          "link": "/diagnostics",
+          "linkText": "Explore"
+        },
+        {
+          "title": "Sponsorship & Marketing",
+          "description": "Verizon’s sponsorship push continues with Bills",
+          "link": "/consultations",
+          "linkText": "Explore"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "Health Monitoring",
+        "description": "Track your health with wearable devices and AI analytics.",
+        "link": "/health-monitoring",
+        "linkText": "Monitor Now"
+      },
+      {
+        "title": "Patient Portals",
+        "description": "Access medical records and appointments online.",
+        "link": "/patient-portals",
+        "linkText": "Sign Up"
+      },
+      {
+        "title": "Teletherapy",
+        "description": "Mental health support through virtual therapy sessions.",
+        "link": "/teletherapy",
+        "linkText": "Get Support"
+      }
+    ]
+  },
+  "content_set_5": {
+    "page1": {
+      "title": "Revolutionizing Education with EdTech",
+      "description": "EdTech platforms are transforming learning with personalized, interactive experiences.",
+      "links": [
+        {
+          "text": "Start Learning",
+          "to": "/edtech"
+        }
+      ]
+    },
+    "page2": {
+      "cards": [
+        {
+          "title": "Online Courses",
+          "description": "Access thousands of courses from top universities online.",
+          "link": "/courses",
+          "linkText": "Browse Now"
+        },
+        {
+          "title": "Learning Analytics",
+          "description": "Track student progress with advanced analytics tools.",
+          "link": "/analytics",
+          "linkText": "Browse Now"
+        }
+      ]
+    },
+    "page2_sections": [
+      {
+        "title": "Virtual Classrooms",
+        "description": "Engage in interactive learning with virtual classroom tools.",
+        "link": "/virtual-classrooms",
+        "linkText": "Join Now"
+      },
+      {
+        "title": "Gamified Learning",
+        "description": "Make learning fun with gamified educational apps.",
+        "link": "/gamified-learning",
+        "linkText": "Play & Learn"
+      },
+      {
+        "title": "Teacher Tools",
+        "description": "Empower educators with advanced teaching platforms.",
+        "link": "/teacher-tools",
+        "linkText": "Explore Tools"
+      }
+    ]
+  }
+}

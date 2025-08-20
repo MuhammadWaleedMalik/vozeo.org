@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "title": "Cookie 政策 - {website.name}",
+    "subtitle": "了解我们如何使用 Cookie 来提升您在体育新闻平台的体验。"
+  },
+  "sections": [
+    {
+      "title": "什么是 Cookie？",
+      "description": "Cookie 是您访问 {website.name} 时存储在您设备上的小型文本文件。它们帮助我们记住您的偏好、提升网站性能，并提供个性化内容。",
+      "icon": "cookie"
+    },
+    {
+      "title": "我们如何使用 Cookie",
+      "description": "我们使用 Cookie 来支持网站的基本功能、进行分析以跟踪使用模式，以及用于广告以提供相关的体育新闻推广。一些 Cookie 由第三方服务设置。",
+      "icon": "info"
+    },
+    {
+      "title": "您的同意",
+      "description": "使用 {website.name} 即表示您同意我们按照说明使用 Cookie。您可以通过调整浏览器设置或使用我们的 Cookie 管理工具撤回同意。",
+      "icon": "settings"
+    },
+    {
+      "title": "数据安全",
+      "description": "我们采用行业标准的安全措施保护 Cookie 数据。但我们无法保证绝对安全，您在网上共享数据时应了解潜在风险。",
+      "icon": "shield"
+    }
+  ]
+}
