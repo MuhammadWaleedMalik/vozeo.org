@@ -5,32 +5,32 @@ import { LanguageProvider } from './contexts/LanguageContext';
 import Header from './components/Layout/Header';
 import Footer from './components/Layout/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
-import About from './pages/About';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
-import Privacy from './pages/Privacy';
-import Contact from './pages/Contact';
-import Cookies from './pages/Cookies';
-import Terms from './pages/Terms';
+import About from './views/About';
+import Login from './views/Login';
+import Signup from './views/Signup';
+import Privacy from './views/Privacy';
+import Contact from './views/Contact';
+import Cookies from './views/Cookies';
+import Terms from './views/Terms';
 
-import FAQs from './pages/Faqs';
+import FAQs from './views/Faqs';
 
 
-import Accessanduse from './pages/Accessanduse';
-import Team from './pages/Teams';
+import Accessanduse from './views/Accessanduse';
+import Team from './views/Teams';
 
-import HomePage from './pages/Home/Home';
-import Disclaimer from './pages/Disclaimer';
-import SportsMediaPage from './pages/Services/SportsMediaPage';
-import InsightsPage from './pages/Services/InsightsPage';
-import SponsorshipPage from './pages/Services/SponsorshipPage';
-import SportsTechnologyPage from './pages/Services/SportsTechnologyPage';
-import SportsNewsPage from './pages/Services/SportsNewsPage';
-import PricingBasic from './pages/PricingBasic';
-import PricingPro from './pages/PricingPro';
-import PricingEnterprise from './pages/PricingEnterprice';
-import DashboardC from './pages/DashboardC';
-import Pricing from './pages/Pricing';
+import HomePage from './views/Home/Home';
+import Disclaimer from './views/Disclaimer';
+import SportsMediaPage from './views/Services/SportsMediaPage';
+import InsightsPage from './views/Services/InsightsPage';
+import SponsorshipPage from './views/Services/SponsorshipPage';
+import SportsTechnologyPage from './views/Services/SportsTechnologyPage';
+import SportsNewsPage from './views/Services/SportsNewsPage';
+import PricingBasic from './views/PricingBasic';
+import PricingPro from './views/PricingPro';
+import PricingEnterprise from './views/PricingEnterprice';
+import DashboardC from './views/DashboardC';
+import Pricing from './views/Pricing';
 
 
 
